@@ -31,7 +31,7 @@ On the side I build small Mac apps and browser extensions for problems I run int
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/kalrazavi/dockbar"><img src="pictures/dockbar.png" alt="DockBar, the Mac Dock on a second monitor"></a><br><b><a href="https://github.com/kalrazavi/dockbar">DockBar</a></b><br>A copy of the Dock for your second screen.<br><sub>Mac app</sub></td>
-    <td width="50%"></td>
+    <td width="50%" valign="top"><img src="pictures/coming-soon.png" alt="Coming soon"><br><b>Coming soon</b><br>The next app is on the workbench.<br><sub>Stay tuned</sub></td>
   </tr>
 </table>
 
